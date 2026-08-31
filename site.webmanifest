@@ -1,0 +1,17 @@
+{
+  "name": "Chen Die (Daphne) | Academic Homepage",
+  "short_name": "Chen Die",
+  "description": "Academic homepage of Chen Die (Daphne), PhD Student in Computer Science at NUS.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f7f3ea",
+  "theme_color": "#21483a",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
